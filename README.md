@@ -1,6 +1,6 @@
-# 🎟️ SeatSpark QA Challenge: find the defects, prove them, report them
+# SeatSpark QA Challenge: find the defects, prove them, report them
 
-> ⚠️ **Local training only. Do not deploy.** This app contains **deliberately
+> **Warning: Local training only. Do not deploy.** This app contains **deliberately
 > seeded defects, including security vulnerabilities**. Run it on `127.0.0.1` only.
 
 SeatSpark is a small event-ticketing web app (PHP 8 + vanilla JS + CSS, no
@@ -23,7 +23,7 @@ and in real QA work.
 
 ---
 
-## 🚀 Quick start
+## Quick start
 
 Requirements: **PHP 8.2+** (no Composer, no extensions beyond the defaults).
 
@@ -56,7 +56,7 @@ php tests/unit.php
 
 ---
 
-## 📚 What's in the box
+## What's in the box
 
 | Path | What it is | CTFL link |
 |---|---|---|
@@ -70,13 +70,13 @@ php tests/unit.php
 
 ---
 
-## 🧩 The challenge (6 missions)
+## The challenge (6 missions)
 
 ### Mission 1: Static testing (no running app allowed) · *CTFL ch. 3*
 Review `SPEC.md` like a reviewer in a formal review. Find **contradictions,
 ambiguities and missing requirements**. Log each one as a review finding (ID,
 location, description, suggested fix).
-> 💡 How many issues can you find before you run a single line of code?
+> Tip: How many issues can you find before you run a single line of code?
 > That is the point of "early testing saves time and money".
 
 ### Mission 2: Review the inherited QA work · *CTFL ch. 1, 4, 5*
@@ -111,7 +111,7 @@ risks, and a clear **Go / No-Go recommendation** with reasons.
 
 ---
 
-## 📝 Defect report template
+## Defect report template
 
 Copy this block for every defect. Keep the `Violates:` line exactly in this
 format, because the self-check reads it.
@@ -144,7 +144,7 @@ many are false positives, but not *which ones*.
 
 ---
 
-## 🏁 Scoring (for instructors and self-assessment)
+## Scoring (for instructors and self-assessment)
 
 | Area | Points |
 |---|---|
@@ -157,11 +157,11 @@ many are false positives, but not *which ones*.
 | **False positives** (reporting spec-compliant behaviour as a defect) | **−3 each** |
 | **Findings that cannot be reproduced in the running app** | **−5 each** |
 
-**Levels:** 🥉 60+ Foundation · 🥈 75+ Practitioner · 🥇 90+ Test Lead
+**Levels:** 60+ Foundation · 75+ Practitioner · 90+ Test Lead
 
 ---
 
-## ⚖️ Rules of engagement
+## Rules of engagement
 
 1. **The running app is the system under test.** A finding only counts if you can
    reproduce it in the browser (or with an HTTP request) against a fresh
@@ -174,7 +174,7 @@ many are false positives, but not *which ones*.
 
 ---
 
-## 🎓 CTFL concepts you will touch
+## CTFL concepts you will touch
 
 Seven testing principles · test basis & oracle · verification vs validation ·
 static vs dynamic testing · review types · EP · BVA (2- and 3-value) · decision

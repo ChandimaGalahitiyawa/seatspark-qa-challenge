@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "name": "Alice Perera",
+        "email": "alice@example.com",
+        "age": 29,
+        "member": true,
+        "password_hash": "$2y$12$7pXRUoAejqZyZK8RJ3ALyuUiSRSGtsirfKeUt8IPl1vX3wHk/U1ai",
+        "created_at": "2026-11-02T09:00:00Z"
+    },
+    {
+        "id": 2,
+        "name": "Bob Silva",
+        "email": "bob@example.com",
+        "age": 34,
+        "member": false,
+        "password_hash": "$2y$12$7pXRUoAejqZyZK8RJ3ALyuUiSRSGtsirfKeUt8IPl1vX3wHk/U1ai",
+        "created_at": "2026-11-05T14:30:00Z"
+    }
+]

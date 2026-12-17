@@ -1,0 +1,13 @@
+ID,REQ,Technique,Title,Preconditions,Steps,Test data,Expected result,Actual result,Status,Executed by
+TC-01,REQ-01,EP,Register with valid data,Logged out,Open Sign up; fill all fields; submit,"Name=Test User, Email=test1@example.com, Age=30, Pw=Password123",Account created; redirected to login,As expected,Pass,R.K.
+TC-02,REQ-01,BVA,Name of 41 characters is rejected,Logged out,Fill 41-char name; submit,41 x 'a',Validation error on name,Field would not accept more than 40 chars,Pass,R.K.
+TC-03,REQ-02,BVA,Age 15 is rejected,Logged out,Register with age 15,Age=15,Error 'Age must be between 16 and 120.',As expected,Pass,R.K.
+TC-04,REQ-02,BVA,Age 30 is accepted,Logged out,Register with age 30,Age=30,Account created,As expected,Pass,R.K.
+TC-05,REQ-03,EP,Register with plus address,Logged out,Register with plus address,Email=qa+1@example.com,Account created,,Not run,
+TC-06,REQ-06,EP,Wrong password shows generic message,Account exists,Log in with wrong password,alice@example.com / wrong,Generic error message,Message shown,Pass,R.K.
+TC-07,REQ-09,EP,Search by title,On home page,Search 'Jazz',q=Jazz,Jazz Night listed,Jazz Night listed,Pass,R.K.
+TC-08,REQ-10,BVA,Book 3 tickets,Logged in as Bob,Open Tech Meetup; qty 3; continue,Qty=3,Order created (Pending),As expected,Pass,R.K.
+TC-09,REQ-10,BVA,Book 7 tickets is rejected,Logged in,Qty 7; continue,Qty=7,Error message,Browser blocked submit,Pass,R.K.
+TC-10,REQ-12,Decision table,Member discount,Logged in as Alice,Book 2 x Tech Meetup,No promo,10% off; total $19.50,$19.50,Pass,R.K.
+TC-11,REQ-15,State transition,Pay a pending order,Pending order exists,Open order; Pay now,,Status Paid,,Not run,
+TC-12,REQ-07,State transition,Lockout after 3 failures,Account exists,,,,,Not run,

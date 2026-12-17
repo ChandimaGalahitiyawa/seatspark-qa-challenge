@@ -1,0 +1,6 @@
+# Apache: block internal folders and data files
+RedirectMatch 403 ^/(lib|data|tests|tools|qa|\.instructor|\.git)(/|$)
+<FilesMatch "\.(md|json|csv|sh|lock)$">
+  Require all denied
+</FilesMatch>
+Options -Indexes

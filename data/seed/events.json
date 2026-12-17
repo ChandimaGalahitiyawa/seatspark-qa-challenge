@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "title": "Jazz Night",
+        "city": "Colombo",
+        "date": "2027-02-14",
+        "venue": "Harbour Hall",
+        "price_cents": 2500,
+        "capacity": 50,
+        "sold": 47
+    },
+    {
+        "id": 2,
+        "title": "Tech Meetup",
+        "city": "Kandy",
+        "date": "2027-03-03",
+        "venue": "Lakeside Hub",
+        "price_cents": 1000,
+        "capacity": 100,
+        "sold": 10
+    },
+    {
+        "id": 3,
+        "title": "Rock Fest",
+        "city": "Galle",
+        "date": "2027-04-20",
+        "venue": "Fort Grounds",
+        "price_cents": 4500,
+        "capacity": 200,
+        "sold": 200
+    },
+    {
+        "id": 4,
+        "title": "Comedy Hour",
+        "city": "Colombo",
+        "date": "2027-01-29",
+        "venue": "The Loft",
+        "price_cents": 1500,
+        "capacity": 80,
+        "sold": 0
+    }
+]

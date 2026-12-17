@@ -1,0 +1,8 @@
+# Runtime data (created from data/seed on first run)
+data/runtime/
+
+# Instructor-only material: never commit
+.instructor/
+
+.DS_Store
+*.log

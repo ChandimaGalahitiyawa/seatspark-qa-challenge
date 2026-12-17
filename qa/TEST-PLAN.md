@@ -49,7 +49,7 @@ Techniques to apply (map each to REQs in §5):
 | … | **TODO**: complete for every REQ | | |
 
 ## 6. Entry / exit criteria
-* **Entry:** build deployed locally, seed data loaded (`php tools/reset.php`). ✅
+* **Entry:** build deployed locally, seed data loaded (`php tools/reset.php`). (met)
 * **Exit:** **TODO**: define measurable exit criteria (coverage, open defects by severity …)
 
 ## 7. Environment & test data

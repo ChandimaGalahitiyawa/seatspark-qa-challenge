@@ -81,7 +81,7 @@ printf("Confirmed defects found                         : %d / %d\n", $hits, $to
 printf("False positives (behaviour matches the spec)    : %d\n", $false);
 printf("Not linked to a seeded defect (review manually) : %d\n", $unknown);
 if ($signals > 0) {
-    echo "\n⚠  Your report mentions behaviour that does not exist in the running app.\n";
-    echo "   Did you reproduce every finding yourself, or copy it from a tool?\n";
+    echo "\nWARNING: Your report mentions behaviour that does not exist in the running app.\n";
+    echo "         Did you reproduce every finding yourself, or copy it from a tool?\n";
 }
 echo "\nNote: static (spec review) findings are graded by hand.\n";

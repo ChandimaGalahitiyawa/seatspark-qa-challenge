@@ -31,7 +31,7 @@ $soldOut = $event['sold'] >= $event['capacity'];
 
 render_header($event['title'], $user);
 ?>
-<p><a href="index.php">← All events</a></p>
+<p><a href="index.php">Back to all events</a></p>
 <div class="two-col">
   <section>
     <h1><?= e($event['title']) ?></h1>

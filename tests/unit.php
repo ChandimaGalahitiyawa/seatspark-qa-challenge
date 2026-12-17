@@ -12,7 +12,7 @@ function check(string $name, bool $cond): void
 {
     global $pass, $fail;
     $cond ? $pass++ : $fail++;
-    printf("  %s %s\n", $cond ? "\033[32m✔\033[0m" : "\033[31m✘\033[0m", $name);
+    printf("  %s %s\n", $cond ? "\033[32mPASS\033[0m" : "\033[31mFAIL\033[0m", $name);
 }
 
 echo "Validators\n";
@@ -33,11 +33,11 @@ check('promo: SPARK20 recognised', promo_rate('SPARK20') === 0.20);
 check('promo: lowercase spark20 recognised', promo_rate('spark20') === 0.20);
 check('promo: unknown code returns null', promo_rate('NOPE') === null);
 $q = quote(2500, 2, false, 0.0);
-check('quote: no discount → 50.00 + 1.50 fee', $q['total_cents'] === 5150);
+check('quote: no discount => 50.00 + 1.50 fee', $q['total_cents'] === 5150);
 $q = quote(2500, 2, true, 0.0);
-check('quote: member 10% → 45.00 + 1.50 fee', $q['total_cents'] === 4650);
+check('quote: member 10% => 45.00 + 1.50 fee', $q['total_cents'] === 4650);
 $q = quote(2500, 2, false, 0.20);
-check('quote: promo 20% → 40.00 + 1.50 fee', $q['total_cents'] === 4150);
+check('quote: promo 20% => 40.00 + 1.50 fee', $q['total_cents'] === 4150);
 
 echo "Order lifecycle\n";
 check('pending can be paid', in_array('pay', allowed_actions('pending'), true));

@@ -24,7 +24,7 @@ $owner = db_find('users', (int)$order['user_id']);
 
 render_header('Order #' . $order['id'], $user);
 ?>
-<p><a href="orders.php">← My orders</a></p>
+<p><a href="orders.php">Back to my orders</a></p>
 <h1>Order #<?= (int)$order['id'] ?></h1>
 <div class="two-col">
   <section class="panel">
